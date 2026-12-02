@@ -98,15 +98,15 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.15, duration: 0.9 }}
-          className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-[0.95] max-w-5xl drop-shadow-[0_4px_20px_rgba(0,0,0,0.9)]"
+          className="font-display text-6xl sm:text-7l md:text-8xl lg:text-9xl leading-[0.95] max-w-5xl drop-shadow-[0_4px_20px_rgba(0,0,0,0.9)]"
         >
           <span className="text-gold-gradient block drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
             Agronejo FM
           </span>
-          <span className="block mt-3 text-3xl sm:text-4xl md:text-5xl text-cream drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+          <span className="block mt-3 text-xl sm:text-2xl md:text-3xl text-cream drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
             A voz do agro, o som do Brasil
           </span>
-          <span className="block text-2xl sm:text-3xl md:text-4xl text-[#d0c7b7] font-sans font-light tracking-normal mt-2 drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+          <span className="block text-xl sm:text-2xl md:text-3xl text-[#d0c7b7] font-sans font-light tracking-normal mt-2 drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
             On-line do Brasil para o Mundo
           </span>
         </motion.h1>
@@ -118,7 +118,8 @@ export function HeroSection() {
           className="mt-8 max-w-2xl text-base md:text-lg text-[#f0eadd] leading-relaxed drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)] font-normal"
         >
           A frequência que conecta tradição, grandes sucessos e a melhor companhia do seu dia. Onde
-          o modão e os novos lançamentos se encontram sem interrupções.
+          os clássicos e os novos lançamentos do sertanejo universitário se encontram sem
+          interrupções.
         </motion.p>
 
         <motion.div
